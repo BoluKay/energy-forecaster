@@ -1,4 +1,4 @@
-# ⚡ Energy Bill Forecaster
+#  Energy Bill Forecaster
 
 Predicting electricity usage 
 
@@ -14,6 +14,4 @@ Predicting electricity usage
 - Weekly patterns: weekday vs weekend differences
 
 ## Next Steps
-- Build forecasting model
-- Create interactive web interface
-- Deploy live demo
+- Live demo: https://energy-forecaster-projproj.streamlit.app/
